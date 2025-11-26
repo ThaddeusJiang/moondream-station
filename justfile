@@ -17,3 +17,7 @@ stop:
 
 console:
     moondream-station
+
+status:
+    #!/usr/bin/env sh
+    screen -list | grep moondream-station || echo "No moondream-station session found"
